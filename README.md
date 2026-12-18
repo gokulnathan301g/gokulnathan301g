@@ -1,6 +1,6 @@
 # 💫 About Me:
 👋 Hi, I'm **Gokulnath R**, an Engineering student passionate about **Artificial Intelligence and Machine Learning**.<br>  
-🚀 On a mission to master AI tools, build impactful real-world projects, and land a **top-tier placement (50 LPA+ goal)**.<br>  
+🚀 On a mission to master AI tools, build impactful real-world projects, and land a **top-tier placement (12+ LPA+ goal)**.<br>  
 🧠 Leveling up daily through **coding (SkillRack, LeetCode)**, **AI research**, and **smart system development**.<br>  
 🧑‍💻 **Projects:** Movie Genre Popularity Analysis, Autonomous Mobility System, Medical Chatbot (Edu use)<br>  
 🌱 Currently learning **Python**, **Flutter**, and **Machine Learning frameworks**.<br>  
